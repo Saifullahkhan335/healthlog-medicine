@@ -16,6 +16,7 @@
       "bundleIdentifier": "com.anonymous.medicine-record"
     },
     "android": {
+      "package": "com.anonymous.medicinerecord",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
